@@ -1,1 +1,1 @@
-# rubiks-cube-solver-master
+# rubiks-cube-solver
